@@ -37,11 +37,25 @@ Vercel is een populaire hosting- en deploymentoplossing die geoptimaliseerd is v
 
 ## Research eXperience 🔍
 
-### User eXperience:
-Astro focust zich op performance en SEO, wat belangrijk is voor gebruikers. Snel ladende pagina’s verbeteren de gebruikerservaring en zorgen voor hogere conversie en klanttevredenheid.
-### Dev eXperience:
- Voor developers kan Astro in het begin complex lijken, vooral omdat het nog een nieuw framework is en de community kleiner is. Echter, de flexibiliteit van Astro om met meerdere frameworks te werken biedt sterke voordelen zodra je het onder de knie hebt. Het vereist wel aandacht voor het voorkomen van inconsistenties bij het mixen van frameworks.
-Wanneer dit goed wordt aangepakt, biedt Astro uitstekende performance en SEO-voordelen, vooral voor contentgestuurde websites zoals vacatureplatforms.
+### UX 
 
-### Content Management eXperience :
-Voor de DDA-vacaturewebsite is Astro een goede keuze omdat de site voornamelijk dynamische content heeft zonder al te veel interactieve elementen. Dit stelt je in staat om te focussen op performance en SEO. Hoewel er filters zijn waarbij state-management nodig is, kan je voor die specifieke componenten frameworks zoals SvelteKit of React gebruiken, wat een naadloze integratie mogelijk maakt en de performance maximaliseert.
+Astro focust zich erg op de performance en SEO bij het genereren van content-rijke websites denk aan blogs, portfolio's en dus niet complex interactieve websites zoals chat applicaties enzovoorts hiervoor zou je beter een ander framework voor kunnen kiezen maar het is niet onmogelijk met Astro, wel complexer. 
+
+De snelle performance die Astro biedt komt mede door het principe Astro Islands, dit principe zorgt ervoor dat standaard eerst alleen HTML & CSS word geladen en client side javascript niet, alleen pas als je aangeeft dat het client-side is word het gezien als JS en de rest van de website blijft dan volledig statisch HTML. 
+
+Dus samengevat, Astro probeert onnodige javascript te vermijden door onder andere SSG en dit is natuurlijk direct altijd goed voor de performance want JS is meestal het sloomst ladende deel van een website. 
+
+### DX 
+
+Voor developers kan Astro een super fijn framework zijn omdat het veel flexibiliteit biedt, zoals ik voorheen heb besproken maak je met Astro altijd gebruik van Astro Islands en kun je daarbij ook components bouwen in verschillende frameworks zoals : Svelte.kit, React, Vue of Next en nog meer. Waarom dit handig is ? Voor het maken van bepaalde delen / components zijn andere frameworks nou eenmaal iets beter bijvoorbeeld kwa performance of documentatie. Neem als voorbeeld een zoekbar of filterfunctie deze zou je misschien beter kunnen bouwen in React omdat dit ecosysteem veel volwassener is en beter omgaat met interactieve elementen. 
+
+Astro heeft een vrij hoge learning curve vindt ik, ten eerste is het nog vrij nieuw, de documentatie is erg goed maar de community nog groeiende dit betekent dat er veel minder te vinden over is op het internet als volwassenere frameworks zoals : React of Next. Daarnaast brengt het wel de flexibiliteit om delen te maken in andere frameworks wat weer automatisch leidt tot complexiteit want dit moet je maar eenmaal begrijpen. Daarnaast is het nadenken over bepaalde combinaties van frameworks ook erg belangrijk voor de toekomstbestendigheid van je project dus dit maak het nog iets complexer. 
+
+Al met al denk ik dat Astro een super krachtig framework kan zijn en zeker als je snel andere frameworks begrijpt of al kent zodat je ze kan combineren tijdens een project. 
+
+### CMX 
+
+Ik heb gekozen voor Directus omdat dit de afgelopen projecten fijn mee was om te werken in vergelijking tot Contentful vindt ik het eenvoudig te gebruiken en heeft het duidelijke documentatie, daarnaast is de interface simpel en zelfs voor non technische personen eenvoudig te gebruiken. 
+
+Omdat het open-source is zijn er regelmatig updates en mede door de actieve community die Directus heeft opgebouwd in de afgelopen jaren. 
+
