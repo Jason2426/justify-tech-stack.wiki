@@ -4,7 +4,7 @@ Astro focust zich erg op de performance en SEO bij het genereren van content-rij
 
 De snelle performance die Astro biedt komt mede door het principe Astro Islands, dit principe zorgt ervoor dat standaard eerst alleen HTML & CSS word geladen en client side javascript niet, alleen pas als je aangeeft dat het client-side is word het gezien als JS en de rest van de website blijft dan volledig statisch HTML. 
 
-Dus samengevat, Astro probeert onnodige javascript te vermijden en dit is natuurlijk direct altijd goed voor de performance want JS is meestal het sloomst ladende deel van een website. 
+Dus samengevat, Astro probeert onnodige javascript te vermijden door onder andere SSG en dit is natuurlijk direct altijd goed voor de performance want JS is meestal het sloomst ladende deel van een website. 
 
 # DX 
 
