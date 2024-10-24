@@ -16,7 +16,9 @@ Al met al denk ik dat Astro een super krachtig framework kan zijn en zeker als j
 
 # CMX 
 
-Er is gelukkig goede documentatie voor het gebruiken van Astro en Directus samen die duidelijk uitlegd wat de mogelijkheden zijn en hoe je ze kunt bereiken. 
+Ik heb gekozen voor Directus omdat dit de afgelopen projecten fijn mee was om te werken in vergelijking tot Contentful vindt ik het eenvoudig te gebruiken en heeft het duidelijke documentatie, daarnaast is de interface simpel en zelfs voor non technische personen eenvoudig te gebruiken. 
+
+Omdat het open-source is zijn er regelmatig updates en mede door de actieve community die Directus heeft opgebouwd in de afgelopen jaren. 
 
 
 
