@@ -17,9 +17,9 @@ Astro optimaliseert ook automatisch je JavaScript door alleen noodzakelijke code
 
 ## Key Features 🗝️
 
-Static Site Generation: Astro genereert statische sites die extreem snel laden, zelfs met veel content zoals vacatures. Dit is essentieel voor een goede gebruikerservaring en SEO.
-Partial Hydration: Alleen de JavaScript die nodig is voor interactieve elementen wordt geladen. Dit betekent snellere laadtijden voor pagina's zonder veel interactie.
-Dynamic and Static Content: Het biedt een goede balans tussen statische pagina's en dynamische secties die via server-side APIs worden geladen.
+- Static Site Generation: Astro genereert statische sites die extreem snel laden, zelfs met veel content zoals vacatures. Dit is essentieel voor een goede gebruikerservaring en SEO.
+- Partial Hydration: Alleen de JavaScript die nodig is voor interactieve elementen wordt geladen. Dit betekent snellere laadtijden voor pagina's zonder veel interactie.
+- Dynamic and Static Content: Het biedt een goede balans tussen statische pagina's en dynamische secties die via server-side APIs worden geladen.
 
 ## Nadelen ❌
 Hoewel Astro veel voordelen biedt, is het nog relatief nieuw en minder volwassen dan bijvoorbeeld React of Next.js. Dit betekent dat er minder kant-en-klare oplossingen, libraries, en tutorials beschikbaar zijn.
